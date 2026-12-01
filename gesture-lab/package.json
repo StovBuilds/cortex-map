@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "cortex-gesture": "*",
-    "cortex-map": "*",
+    "@stovbuilds/cortex-map": "*",
     "qrcode-generator": "^1.5.2",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",

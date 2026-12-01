@@ -1,6 +1,6 @@
 import { StrictMode, useEffect, useMemo, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
-import { CortexMap, type CortexMapHandle, type CortexMapNode } from "cortex-map";
+import { CortexMap, type CortexMapHandle, type CortexMapNode } from "@stovbuilds/cortex-map";
 import { createCortexMapAdapter, type Point } from "cortex-gesture";
 import { CLUSTERS, makeSampleData } from "../../demo/src/sampleData";
 import { mountShell } from "./shell";

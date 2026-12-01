@@ -7,13 +7,13 @@ edges; the clusters, colours and theme are all yours.
 [Full docs on GitHub](https://github.com/StovBuilds/cortex-map)
 
 ```bash
-npm install cortex-map
+npm install @stovbuilds/cortex-map
 ```
 
 React 18+ is a peer dependency. `three` and `react-force-graph-3d` are installed with it.
 
 ```tsx
-import { CortexMap, type ClusterDef, type CortexMapNode, type CortexMapEdge } from "cortex-map";
+import { CortexMap, type ClusterDef, type CortexMapNode, type CortexMapEdge } from "@stovbuilds/cortex-map";
 
 const clusters: ClusterDef[] = [
   { name: "Ideas", color: "#ffcf7a", angleDeg: 30 },

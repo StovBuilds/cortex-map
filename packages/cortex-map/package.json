@@ -1,5 +1,5 @@
 {
-  "name": "cortex-map",
+  "name": "@stovbuilds/cortex-map",
   "version": "0.1.0",
   "description": "A cinematic 3D knowledge-graph visualization — the \"war-table\" memory map. Bring your own nodes and edges; clusters, colours, and theme are fully yours.",
   "license": "MIT",

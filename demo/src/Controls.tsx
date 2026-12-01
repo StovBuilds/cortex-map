@@ -2,7 +2,7 @@ import { useState } from "react";
 import {
   DEFAULT_THEME,
   type CortexMapTheme, type ClusterDef, type ClusterPersona,
-} from "cortex-map";
+} from "@stovbuilds/cortex-map";
 
 /**
  * Live theming panel for the demo.
