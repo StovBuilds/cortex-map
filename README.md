@@ -186,6 +186,10 @@ npm run build      # package (tsup) + demo (vite)
 
 The demo consumes the package source directly, edit `packages/cortex-map/src/` and the dev server hot-reloads.
 
+## Made by
+
+Built by [Jack Stovell](https://jstov.uk) at [AI by APE](https://aibyape.com), a London studio that builds websites and AI tools for small businesses.
+
 ## License
 
 [MIT](LICENSE)

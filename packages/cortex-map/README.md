@@ -41,3 +41,7 @@ Theming, live effects, the built-in UI and the camera API are documented in the
 see [cortex-gesture](https://www.npmjs.com/package/cortex-gesture).
 
 MIT licence.
+
+## Made by
+
+Built by [Jack Stovell](https://jstov.uk) at [AI by APE](https://aibyape.com), a London studio that builds websites and AI tools for small businesses.

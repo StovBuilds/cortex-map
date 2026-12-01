@@ -219,3 +219,7 @@ custom gestures through the panel, the dial, accessible mode, and record / repla
 - `gesture-lab/e2e/tracker.e2e.mjs` / `face.e2e.mjs`: the real MediaPipe trackers on a
   video of hand / face photos (needs a local video; see the files). The face run checks
   the direction conventions: a face turned to its own right reads + yaw.
+
+## Made by
+
+Built by [Jack Stovell](https://jstov.uk) at [AI by APE](https://aibyape.com), a London studio that builds websites and AI tools for small businesses.
