@@ -7,7 +7,7 @@ export default defineConfig({
   resolve: {
     alias: {
       // consume the package source directly — no build step while developing
-      "cortex-map": fileURLToPath(new URL("../packages/cortex-map/src/index.ts", import.meta.url)),
+      "@stovbuilds/cortex-map": fileURLToPath(new URL("../packages/cortex-map/src/index.ts", import.meta.url)),
     },
   },
 });

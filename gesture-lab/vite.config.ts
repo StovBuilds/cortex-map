@@ -8,7 +8,7 @@ export default defineConfig({
   plugins: [react()],
   resolve: {
     alias: {
-      "cortex-map": here("../packages/cortex-map/src/index.ts"),
+      "@stovbuilds/cortex-map": here("../packages/cortex-map/src/index.ts"),
       "cortex-gesture": here("../packages/gesture/src/index.ts"),
     },
   },
