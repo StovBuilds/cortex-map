@@ -10,7 +10,7 @@
     "esModuleInterop": true,
     "noEmit": true,
     "paths": {
-      "cortex-map": ["../packages/cortex-map/src/index.ts"],
+      "@stovbuilds/cortex-map": ["../packages/cortex-map/src/index.ts"],
       "cortex-gesture": ["../packages/gesture/src/index.ts"]
     }
   },

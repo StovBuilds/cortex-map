@@ -1,7 +1,7 @@
 // A fictional "second brain" dataset — the memory map of an imaginary indie
 // game studio. Deterministic (seeded PRNG) so the demo looks the same on every
 // load and screenshots stay reproducible. No real data anywhere.
-import type { ClusterDef, CortexMapEdge, CortexMapNode } from "cortex-map";
+import type { ClusterDef, CortexMapEdge, CortexMapNode } from "@stovbuilds/cortex-map";
 
 export const CLUSTERS: ClusterDef[] = [
   { name: "Ideas", color: "#ffcf7a", angleDeg: 25, persona: { ringRate: 1.3, halo: 1.25, volatility: 0.7 } },

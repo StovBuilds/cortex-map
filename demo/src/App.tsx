@@ -2,7 +2,7 @@ import { useDeferredValue, useMemo, useRef, useState } from "react";
 import {
   CortexMap, DEFAULT_THEME,
   type ClusterDef, type CortexMapHandle, type CortexMapNode, type CortexMapTheme,
-} from "cortex-map";
+} from "@stovbuilds/cortex-map";
 import { CLUSTERS, makeSampleData } from "./sampleData";
 import { Controls } from "./Controls";
 

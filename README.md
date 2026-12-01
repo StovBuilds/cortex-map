@@ -15,7 +15,7 @@ Your data renders as glowing constellations on a holographic table: each cluster
 ## Install
 
 ```bash
-npm install cortex-map
+npm install @stovbuilds/cortex-map
 ```
 
 React 18+ is a peer dependency. `three` and `react-force-graph-3d` come along as dependencies, so there's nothing else to set up.
@@ -23,12 +23,12 @@ React 18+ is a peer dependency. `three` and `react-force-graph-3d` come along as
 For hands, head and game-controller input, add [cortex-gesture](packages/gesture/README.md) as well:
 
 ```bash
-npm install cortex-map cortex-gesture
+npm install @stovbuilds/cortex-map cortex-gesture
 ```
 
 ```tsx
 import { useEffect, useRef } from "react";
-import { CortexMap, type CortexMapHandle } from "cortex-map";
+import { CortexMap, type CortexMapHandle } from "@stovbuilds/cortex-map";
 import { GestureController, createCortexMapAdapter } from "cortex-gesture";
 
 export function HandsFreeBrain({ nodes, edges, clusters }) {
@@ -55,7 +55,7 @@ To run the demos locally, clone the repo, `npm install`, then `npm run dev` (the
 ## Quickstart
 
 ```tsx
-import { CortexMap, type ClusterDef, type CortexMapNode, type CortexMapEdge } from "cortex-map";
+import { CortexMap, type ClusterDef, type CortexMapNode, type CortexMapEdge } from "@stovbuilds/cortex-map";
 
 const clusters: ClusterDef[] = [
   { name: "Ideas",    color: "#ffcf7a", angleDeg: 30 },
@@ -185,6 +185,10 @@ npm run build      # package (tsup) + demo (vite)
 ```
 
 The demo consumes the package source directly, edit `packages/cortex-map/src/` and the dev server hot-reloads.
+
+## Made by
+
+Built by [Jack Stovell](https://jstov.uk) at [AI by APE](https://aibyape.com), a London studio that builds websites and AI tools for small businesses.
 
 ## License
 
