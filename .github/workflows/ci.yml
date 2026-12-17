@@ -23,3 +23,10 @@ jobs:
       - run: npm run typecheck
       - run: npm test
       - run: npm run build
+      - name: Demo analytics functions parse
+        run: for f in demo/functions/api/*.js demo/public/stats.js; do node --check "$f"; done
+      - name: Demo ships its analytics tracker and privacy opt-out
+        run: |
+          grep -q '<script defer src="/stats.js"></script>' demo/dist/index.html
+          grep -q '"/api/track"' demo/dist/stats.js
+          grep -q 'data-analytics-optout' demo/dist/privacy.html

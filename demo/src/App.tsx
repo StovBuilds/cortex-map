@@ -85,6 +85,11 @@ export default function App() {
         >
           GitHub
         </a>
+        {!EMBED && (
+          <a href="/privacy" style={{ color: "#8fc7ff", textDecoration: "none", opacity: 0.7 }}>
+            Privacy
+          </a>
+        )}
       </header>
       <main style={{ flex: 1, minHeight: 0, position: "relative" }}>
         <CortexMap
