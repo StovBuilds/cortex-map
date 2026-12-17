@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Privacy · cortex-map demo</title>
+<meta name="description" content="What the cortex-map demo counts about visits, anonymously, and how to turn it off.">
+<link rel="canonical" href="https://cortex-map.pages.dev/privacy">
+<style>
+  body { margin: 0; background: #04060d; color: #cfe3f7; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { font-size: 1.6rem; margin: 0 0 1rem; }
+  a { color: #8fc7ff; }
+  button { font: inherit; color: inherit; cursor: pointer; border-radius: 999px; border: 1px solid rgba(120,165,210,0.4); background: transparent; padding: 6px 16px; }
+  .state { opacity: 0.7; margin-left: 8px; }
+</style>
+<script defer src="/stats.js"></script>
+</head>
+<body>
+<main>
+  <h1>Privacy</h1>
+  <p>This demo is run by Adapt Progress Evolve Limited (company number 10047328, England and Wales). It sets no cookies and loads no advertising or third-party trackers.</p>
+  <p>We count visits ourselves, anonymously, so we know whether people use the demo and where they found it. For each page view our own script sends our server: the page address, how far down the page you scrolled, how long the page was open, whether you clicked a link to another site (and which site), the website you came from (its domain only, and only on the first page of your visit), any campaign tags in the link (utm_source, utm_medium, utm_campaign), whether your screen is phone, tablet or desktop size, and the country Cloudflare reports for the request. These are tied together by a random id that lives only in that browser tab and is forgotten when you close it.</p>
+  <p>We do not store your IP address or browser details, never record anything you type, and cannot tell who you are from this data. It stays on our Cloudflare account and is not shared or sold. The script does not run if your browser sends a Global Privacy Control or Do Not Track signal. Our lawful basis is our legitimate interest in understanding how the demo is used. We keep this data for up to 24 months.</p>
+  <p><button type="button" data-analytics-optout>Turn off anonymous statistics</button><span class="state" data-analytics-state></span></p>
+  <p>Questions: <a href="mailto:hello@adaptprogressevolve.com">hello@adaptprogressevolve.com</a>. <a href="/">Back to the demo</a>.</p>
+</main>
+</body>
+</html>
